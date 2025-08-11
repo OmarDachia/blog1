@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Blog</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">
+                    <a href="#">
+                        <span class="logo-icon"><i class="fas fa-pen-fancy"></i></span>
+                        <span>ModernBlog</span>
+                    </a>
+                </h1>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#" class="active"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="#"><i class="fas fa-user"></i> About</a></li>
+                        <li><a href="#"><i class="fas fa-th-list"></i> Categories</a></li>
+                        <li><a href="#"><i class="fas fa-envelope"></i> Contact</a></li>
+                        <li><a href="#" class="btn-subscribe">Subscribe</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Welcome to ModernBlog</h2>
+                <p>Discover insightful articles on technology, design, and more</p>
+                <div class="search-box">
+                    <input type="text" placeholder="Search articles...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content container">
+        <section class="blog-posts">
+            <article class="post featured">
+                <div class="post-image">
+                    <img src="https://source.unsplash.com/random/800x400/?technology" alt="Featured post image">
+                </div>
+                <div class="post-content">
+                    <div class="post-meta">
+                        <span class="post-date"><i class="far fa-calendar-alt"></i> June 15, 2023</span>
+                        <span class="post-category"><i class="fas fa-tag"></i> Technology</span>
+                        <span class="post-comments"><i class="far fa-comment"></i> 12 Comments</span>
+                    </div>
+                    <h2 class="post-title"><a href="#">The Future of Web Development in 2023</a></h2>
+                    <p class="post-excerpt">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris. Vivamus hendrerit arcu sed erat molestie vehicula. Sed auctor neque eu tellus rhoncus ut eleifend nibh porttitor...</p>
+                    <div class="post-footer">
+                        <a href="#" class="read-more">Continue Reading <i class="fas fa-arrow-right"></i></a>
+                        <div class="post-reading-time">
+                            <i class="far fa-clock"></i> 5 min read
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <div class="posts-grid">
+                <article class="post">
+                    <div class="post-image">
+                        <img src="https://source.unsplash.com/random/400x300/?travel" alt="Post image">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date"><i class="far fa-calendar-alt"></i> June 10, 2023</span>
+                            <span class="post-category"><i class="fas fa-tag"></i> Travel</span>
+                        </div>
+                        <h2 class="post-title"><a href="#">My Adventure in the Swiss Alps</a></h2>
+                        <p class="post-excerpt">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris...</p>
+                        <div class="post-footer">
+                            <a href="#" class="read-more">Read More</a>
+                            <div class="post-reading-time">
+                                <i class="far fa-clock"></i> 3 min read
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post">
+                    <div class="post-image">
+                        <img src="https://source.unsplash.com/random/400x300/?food" alt="Post image">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date"><i class="far fa-calendar-alt"></i> June 5, 2023</span>
+                            <span class="post-category"><i class="fas fa-tag"></i> Food</span>
+                        </div>
+                        <h2 class="post-title"><a href="#">10 Healthy Breakfast Recipes</a></h2>
+                        <p class="post-excerpt">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris...</p>
+                        <div class="post-footer">
+                            <a href="#" class="read-more">Read More</a>
+                            <div class="post-reading-time">
+                                <i class="far fa-clock"></i> 4 min read
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="pagination">
+                <a href="#" class="page-nav disabled"><i class="fas fa-chevron-left"></i> Previous</a>
+                <div class="page-numbers">
+                    <a href="#" class="active">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <span>...</span>
+                    <a href="#">8</a>
+                </div>
+                <a href="#" class="page-nav">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </section>
+
+        <aside class="sidebar">
+            <div class="widget about-widget">
+                <div class="author-avatar">
+                    <img src="https://source.unsplash.com/random/150x150/?portrait" alt="Author avatar">
+                </div>
+                <h3 class="widget-title">About the Author</h3>
+                <p>Hello! I'm Sarah, a web developer and content creator passionate about sharing knowledge through blogging.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="widget newsletter-widget">
+                <h3 class="widget-title">Newsletter</h3>
+                <p>Get the latest posts delivered right to your inbox</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn-subscribe">Subscribe</button>
+                </form>
+            </div>
+
+            <div class="widget categories-widget">
+                <h3 class="widget-title">Categories</h3>
+                <ul class="category-list">
+                    <li><a href="#"><i class="fas fa-laptop-code"></i> Technology <span class="count">12</span></a></li>
+                    <li><a href="#"><i class="fas fa-umbrella-beach"></i> Travel <span class="count">8</span></a></li>
+                    <li><a href="#"><i class="fas fa-utensils"></i> Food <span class="count">15</span></a></li>
+                    <li><a href="#"><i class="fas fa-heartbeat"></i> Health <span class="count">7</span></a></li>
+                    <li><a href="#"><i class="fas fa-book"></i> Education <span class="count">9</span></a></li>
+                </ul>
+            </div>
+
+            <div class="widget popular-posts">
+                <h3 class="widget-title">Popular Posts</h3>
+                <div class="popular-post">
+                    <a href="#" class="popular-post-image">
+                        <img src="https://source.unsplash.com/random/100x100/?tech" alt="Popular post">
+                    </a>
+                    <div class="popular-post-content">
+                        <h4><a href="#">Getting Started with React Hooks</a></h4>
+                        <span class="post-date">May 28, 2023</span>
+                    </div>
+                </div>
+                <div class="popular-post">
+                    <a href="#" class="popular-post-image">
+                        <img src="https://source.unsplash.com/random/100x100/?travel" alt="Popular post">
+                    </a>
+                    <div class="popular-post-content">
+                        <h4><a href="#">Best Travel Destinations for 2023</a></h4>
+                        <span class="post-date">May 15, 2023</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ModernBlog</h3>
+                    <p>A modern blog about technology, travel, food and lifestyle.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Technology</a></li>
+                        <li><a href="#">Travel</a></li>
+                        <li><a href="#">Food</a></li>
+                        <li><a href="#">Lifestyle</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Subscribe</h4>
+                    <form class="footer-newsletter">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 ModernBlog. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
